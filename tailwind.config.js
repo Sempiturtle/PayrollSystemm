@@ -14,66 +14,30 @@ export default {
     theme: {
         extend: {
             colors: {
+                // AISAT College brand blue anchored to indigo scale;
+                // slate, emerald, rose, and amber keep Tailwind's semantic defaults.
                 indigo: {
                     50: '#f4f6fc',
-                    100: '#e2e8f5',
-                    200: '#cbd5f0',
-                    300: '#9bb8ff',
-                    400: '#7487d6',
-                    500: '#465cbd',
-                    600: '#1f2ba5', // Logo Blue
-                    700: '#171e87',
-                    800: '#171c6d',
-                    900: '#171b5a',
-                    950: '#0e0f37',
-                },
-                slate: {
-                    50: '#f4f6fc',
-                    100: '#e2e8f5',
-                    200: '#cbd5f0',
-                    300: '#9bb8ff',
-                    400: '#7487d6',
+                    100: '#e6ebf8',
+                    200: '#cdd7f0',
+                    300: '#a3b6e4',
+                    400: '#6e8ad4',
                     500: '#465cbd',
                     600: '#1f2ba5',
                     700: '#171e87',
-                    800: '#171c6d',
-                    900: '#171b5a',
-                    950: '#0e0f37',
+                    800: '#151b6d',
+                    900: '#141958',
+                    950: '#0c0e36',
                 },
-                emerald: {
-                    50: '#f4f6fc',
-                    100: '#cbd5f0',
-                    200: '#9bb8ff',
-                    500: '#465cbd',
-                    600: '#1f2ba5',
-                },
-                rose: {
-                    50: '#f4f6fc',
-                    100: '#cbd5f0',
-                    200: '#9bb8ff',
-                    500: '#465cbd',
-                    600: '#1f2ba5',
-                },
-                amber: {
-                    50: '#f4f6fc',
-                    100: '#cbd5f0',
-                    200: '#9bb8ff',
-                    500: '#465cbd',
-                    600: '#1f2ba5',
-                }
             },
             fontFamily: {
-                sans: ['Inter', 'Outfit', ...defaultTheme.fontFamily.sans],
+                sans: ['Inter', ...defaultTheme.fontFamily.sans],
             },
             boxShadow: {
-                'soft': '0 1px 2px 0 rgb(0 0 0 / 0.04)',
-                'card': '0 1px 3px 0 rgb(0 0 0 / 0.06), 0 1px 2px -1px rgb(0 0 0 / 0.06)',
-                'card-hover': '0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.05)',
-                'elevated': '0 10px 15px -3px rgb(0 0 0 / 0.06), 0 4px 6px -4px rgb(0 0 0 / 0.06)',
-            },
-            borderRadius: {
-                '2xl': '1rem',
-                '3xl': '1.5rem',
+                'soft': '0 1px 2px 0 rgb(15 23 42 / 0.04)',
+                'card': '0 1px 3px 0 rgb(15 23 42 / 0.05), 0 1px 2px -1px rgb(15 23 42 / 0.04)',
+                'card-hover': '0 4px 12px -2px rgb(15 23 42 / 0.07), 0 2px 4px -2px rgb(15 23 42 / 0.04)',
+                'elevated': '0 10px 25px -5px rgb(15 23 42 / 0.08), 0 4px 10px -4px rgb(15 23 42 / 0.04)',
             },
         },
     },
